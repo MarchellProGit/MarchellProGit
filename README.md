@@ -1,319 +1,244 @@
 <div align="center">
-  <!-- HEADER BANNER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Marchell%20Adi%20Pratama&fontSize=50&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Web3%20and%20AI%20Engineer&descAlignY=70&descAlign=62" width="100%" alt="Header Banner" />
-  
-  <!-- "SOLA DEI GLORIA" ANIMATED QUOTE -->
-  <a href="https://github.com/MarchellProGit">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&lines=SOLA+DEI+GLORIA;DATA+SCIENCE+AND+SOFTWARE+ENGINEERING;BUILDING+THE+FUTURE+OF+WEB3;ARCHITECTING+ZERO-TRUST+SYSTEMS;LEVERAGING+AI+AND+INTELLIGENT+SYSTEMS" alt="Sola Dei Gloria" />
-  </a>
-  <br />
-  
-  <!-- QUICK BADGES -->
-  <p align="center">
-    <a href="https://maps.google.com"><img src="https://img.shields.io/badge/Central_Java%2C_Indonesia-0080FF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" /></a>
-    <a href="https://www.linkedin.com/in/marchell-adi-pratama-407523247"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:marchelladipratama05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-00F0FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
-    <a href="https://chellspace.my.id"><img src="https://img.shields.io/badge/ChellSpace_Portal-Live_Demo-00ff41?style=for-the-badge&logo=vercel&logoColor=white" alt="ChellSpace Portal" /></a>
-  </p>
 
-  <p align="center">
-    <a href="https://github.com/MarchellProGit"><img src="https://komarev.com/ghpvc/?username=MarchellProGit&color=0080FF&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" /></a>
-    <a href="https://github.com/MarchellProGit?tab=followers"><img src="https://img.shields.io/github/followers/MarchellProGit?label=FOLLOWERS&style=flat-square&color=003366" alt="Followers" /></a>
-    <a href="https://github.com/MarchellProGit"><img src="https://img.shields.io/github/stars/MarchellProGit?label=STARS&style=flat-square&color=00F0FF" alt="Stars" /></a>
-  </p>
+<img src="assets/hero.svg" alt="Marchell Adi Pratama — Software Engineer" width="100%" />
+
+[![Location](https://img.shields.io/badge/Salatiga,_Indonesia-0d1420?style=for-the-badge&logo=googlemaps&logoColor=d4af37)](https://maps.google.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1420?style=for-the-badge&logo=linkedin&logoColor=00f0ff)](https://www.linkedin.com/in/marchell-adi-pratama-407523247)
+[![Email](https://img.shields.io/badge/Email-0d1420?style=for-the-badge&logo=gmail&logoColor=d4af37)](mailto:marchelladipratama05@gmail.com)
+[![ChellHub](https://img.shields.io/badge/ChellHub-0d1420?style=for-the-badge&logo=cloudflare&logoColor=00ff88)](https://chellhub.web.id)
+[![ChellSpace](https://img.shields.io/badge/ChellSpace-0d1420?style=for-the-badge&logo=vercel&logoColor=00f0ff)](https://chellspace.my.id)
+
+<sub><b>16 public repos</b> &#183; <b>9 languages</b> &#183; <b>8 live services</b> &#183; <b>one ecosystem</b></sub>
+
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
 
-## [ // ARCHITECTURE & PHILOSOPHY ]
+## [ // MANIFESTO ]
 
-> *"There is not a square inch in the whole domain of our human existence over which Christ, who is Sovereign over all, does not cry: 'Mine!'"* — **Abraham Kuyper**  
->  
-> *"Human work, scientific inquiry, and technological craftsmanship are not autonomous monuments of self-glory, but the exercise of divine stewardship—ordering the raw potential of Creation to reflect the wisdom, beauty, and sovereignty of the Creator."* — **Marchell Adi Pratama**
+> *"There is not a square inch in the whole domain of our human existence over which Christ, who is Sovereign over all, does not cry: 'Mine!'"* — **Abraham Kuyper**
 
-> **Core Motivation**: All projects, codebases, machine learning models, and software architectures in this portfolio are constructed not for self-glory, worldly prestige, or career ostentation, but to serve with excellence and honor God (*Sola Dei Gloria*), utilizing the intellectual gifts, reason, and creative faculties bestowed by Grace.
+> *"Human work, scientific inquiry, and technological craftsmanship are not autonomous monuments of self-glory, but the exercise of divine stewardship — ordering the raw potential of Creation to reflect the wisdom, beauty, and sovereignty of the Creator."* — **Marchell Adi Pratama**
 
-I am a **Professional Software Architect and Engineer**, specializing in the intersection of **Web3 Development, Data Science, and Secure Software Architecture**. My core engineering focus lies in resolving complex architectural bottlenecks through decentralized smart contracts, local GPU computing, and hardened asynchronous ecosystems.
+Everything in this profile is built to serve with excellence and honor God (*Sola Dei Gloria*) — not for prestige, and not for a résumé. That is also why I refuse to write claims here that the repositories cannot prove.
 
-* **[ WEB3 & BLOCKCHAIN ]:** Specialization in Ethereum smart contract deployment (Solidity, Foundry/Anvil) and integrating premium glassmorphism interfaces with decentralized backends.
-* **[ AI & DATA SCIENCE ]:** Expertise in NLP pipelines, real-time computer vision (YOLOv8), and semantic Knowledge Graphs for advanced data synthethis.
-* **[ SOFTWARE ENGINEERING ]:** Architecture-first approach utilizing Next.js, robust Node.js/Express patterns, and automated testing/deployment workflows (Selenium).
-* **[ CYBER SECURITY ]:** Active analysis of cryptographic handshakes, zero-trust API boundary enforcement, and bypassing bot-detection through automated heuristics.
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+## [ // WHOAMI ]
 
-## [ // DEEP ANALYTICS DASHBOARD ]
+Informatics Engineering (Data Science) at **FTI UKSW**, Salatiga — and a software engineer in practice, working at the intersection of three things:
+
+- **Commerce systems** — payments, stock, entitlements, and the anti-double-spend logic that keeps them honest.
+- **Automation at scale** — Telegram bot fleets, browser automation, proxy health, mailbox pipelines.
+- **Data & vision** — NLP, computer vision, and knowledge-graph experimentation from coursework and applied research.
+
+I do not ship demos. I ship **systems that run on a live host, serve real users, and have to survive a restart.**
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // MEASURED, NOT DECLARED ]
 
 <div align="center">
-  <table border="0" style="border: none; background: transparent;">
-    <tr>
-      <td width="50%" align="center" style="border: none;">
-        <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=MarchellProGit&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F0FF&icon_color=0080FF&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" width="100%" />
-      </td>
-      <td width="50%" align="center" style="border: none;">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarchellProGit&theme=tokyonight&hide_border=true&fire=00F0FF&ring=0080FF&title=00F0FF&text=ffffff&background=0d1117" alt="GitHub Streak" width="100%" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center" style="border: none;">
-        <br/>
-        <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=MarchellProGit&layout=compact&theme=tokyonight&hide_border=true&title_color=00F0FF&text_color=ffffff&bg_color=0d1117&langs_count=6" alt="Top Languages" width="60%" />
-      </td>
-    </tr>
-  </table>
+<img src="assets/metrics.svg" alt="Measured metrics across the ecosystem" width="100%" />
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+> Every figure is counted from the repositories themselves — not estimated, not rounded up for effect.
+> **If a number here disagrees with a repository, the repository wins and this file is wrong.**
 
-## [ // TECHNOLOGY ARSENAL ]
+| What | Figure | How it was counted |
+|---|---|---|
+| Unit tests on the commerce core | **currently 107 passing, 0 failing** | `node scripts/verify.mjs` on `Chell Store` |
+| Service code across the local ecosystem | **~980,000 lines** | `.js/.ts/.tsx/.py/.sql/.css/.java/.cpp/.c/.php`, excluding `node_modules`, build output and vendored assets |
+| Telegram bots operated as one fleet | **14** | `5.Panel_Pterodactyl/bots/` |
+| Standalone tooling repos published | **16 public** | GitHub API |
+| Data-science notebooks | **45** | `.ipynb` across 6 course folders |
+| Web3 share of the NexusDAO repo | **93% Solidity** | GitHub language breakdown |
+| Languages in production use | **9** | JS · TS · Python · SQL · C · C++ · Java · PHP · Solidity |
 
 <div align="center">
-  <table border="0" style="border: none; background: transparent;">
-    <tr>
-      <td align="center" style="border: none;"><b>[ SYSTEMS & CORE LANGUAGES ]</b></td>
-      <td align="center" style="border: none;"><b>[ DATA SCIENCE & AI/ML ]</b></td>
-    </tr>
-    <tr>
-      <td align="center" style="border: none;"><img src="https://skillicons.dev/icons?i=c,cpp,java,python,php,js,ts,solidity" alt="Languages" /></td>
-      <td align="center" style="border: none;"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,r" alt="Data Science" /></td>
-    </tr>
-    <tr>
-      <td align="center" style="border: none;"><br><b>[ WEB3, BACKEND & DATABASES ]</b></td>
-      <td align="center" style="border: none;"><br><b>[ DEVOPS & SECURITY ]</b></td>
-    </tr>
-    <tr>
-      <td align="center" style="border: none;"><img src="https://skillicons.dev/icons?i=solidity,nodejs,express,react,vite,mysql,postgres,supabase,sqlite" alt="Web3 & Backend" /></td>
-      <td align="center" style="border: none;"><br><img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode" alt="Tools" /></td>
-    </tr>
-  </table>
+<img src="assets/terminal.svg" alt="The verification oracle running: 107 tests, 107 pass, 0 fail" width="100%" />
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+<details>
+<summary><b>How the test count is enforced</b></summary>
 
-## [ // ENTERPRISE ENGINEERING PROJECTS ]
+<br/>
 
-<table border="0" style="border: none; background: transparent;">
-  <tr>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] NexusDAO Platform</h3>
-        <p>A Web3 academic platform with a premium aurora-themed glassmorphism interface, powered by Solidity smart contracts deployed via Anvil/Forge.</p>
-        <p>
-          <kbd>Solidity</kbd> <kbd>Ethereum</kbd> <kbd>Vite</kbd> <kbd>Status: COMPLETED</kbd>
-        </p>
-      </blockquote>
-    </td>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] Chell Store Ecosystem</h3>
-        <p>A multi-product digital store infrastructure integrating Telegram bots, live analytics, and highly-secured administrative Supabase backends.</p>
-        <p>
-          <kbd>Node.js</kbd> <kbd>Next.js</kbd> <kbd>Supabase RLS</kbd> <kbd>Status: IN ACTIVE DEVELOPMENT</kbd>
-        </p>
-      </blockquote>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] ChellSpace Security Ecosystem</h3>
-        <p>A unified desktop security suite featuring HWID licensing, central administration (ChellNexus), single sign-on gateway, and 9 standalone diagnostic modules.</p>
-        <p>
-          <kbd>Python</kbd> <kbd>CustomTkinter</kbd> <kbd>HWID AES-256</kbd> <kbd>Status: IN ACTIVE DEVELOPMENT</kbd>
-        </p>
-      </blockquote>
-    </td>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] ChellTools Suite</h3>
-        <p>A production-ready desktop suite of security and management utilities featuring HWID-locked device verification and secure build environments.</p>
-        <p>
-          <kbd>Python</kbd> <kbd>CustomTkinter</kbd> <kbd>Cryptography</kbd> <kbd>Status: COMPLETED</kbd>
-        </p>
-      </blockquote>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] EcoGuard Analytics</h3>
-        <p>An academically rigorous Air Quality Early Warning System deploying real-time data science models via Streamlit Community Cloud.</p>
-        <p>
-          <kbd>Python</kbd> <kbd>Streamlit</kbd> <kbd>Data Science</kbd> <kbd>Status: COMPLETED</kbd>
-        </p>
-      </blockquote>
-    </td>
-    <td width="50%" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] RegTech Synthesizer</h3>
-        <p>An enterprise-grade Regulatory pipeline engineered to ingest legal text and compile it into a queryable semantic Knowledge Graph.</p>
-        <p>
-          <kbd>NLP</kbd> <kbd>PostgreSQL</kbd> <kbd>FAISS</kbd> <kbd>Status: COMPLETED</kbd>
-        </p>
-      </blockquote>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" colspan="2" valign="top" style="border: none;">
-      <blockquote>
-        <h3>[::] ChellAcademicHistory — Data Science & Computer Science Portfolio</h3>
-        <p>Centralized, version-controlled repository containing source code, algorithms, machine learning pipelines, deep learning models (PyTorch/TensorFlow), computer vision systems (YOLOv8/v11), smart contracts (Solidity/Foundry), and multithreaded networking developed across a 12-trimester Data Science degree curriculum.</p>
-        <p>
-          <kbd>Data Science</kbd> <kbd>Machine Learning</kbd> <kbd>Deep Learning</kbd> <kbd>Computer Vision</kbd> <kbd>Solidity</kbd> <kbd>MIT License</kbd> <kbd>Status: PUBLIC REPOSITORY</kbd>
-        </p>
-      </blockquote>
-    </td>
-  </tr>
-</table>
+`Chell Store` runs its whole suite through a single oracle script:
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## [ // ACADEMIC CURRICULUM & DATA SCIENCE SPECIALIZATION ]
-
-> **Degree Program**: Teknik Informatika | **Specialization**: Data Science | **Structure**: 12 Trimesters (4 Years)  
-> **Institution**: Faculty of Information Technology, Universitas Kristen Satya Wacana (UKSW)
-
-My undergraduate degree in **Teknik Informatika (Data Science Specialization)** combines rigorous mathematical and statistical intelligence with full-spectrum computer science discipline. Source code and projects across all trimesters are archived in [ChellAcademicHistory](https://github.com/MarchellProGit/ChellAcademicHistory).
-
-* **[ SYSTEMS & LOW-LEVEL COMPUTING ]**: C99 Pointer/Matrix Engines, C++11 STL Data Structures, Java Desktop Swing MVC Architecture.
-* **[ SOFTWARE & NETWORK ENGINEERING ]**: Full-Stack PHP 8 / MySQL Web Systems, Multithreaded Python TCP Socket Server Architecture.
-* **[ MACHINE LEARNING & PREDICTIVE ANALYTICS ]**: K-Means, Density-Based DBSCAN, XGBoost Classifier, Random Forest, Regression Analysis, Stratified K-Fold CV.
-* **[ DEEP LEARNING & COMPUTER VISION ]**: PyTorch/TensorFlow Conv2D MNIST Networks, RNN Weather Forecasting, Multi-Layer LSTM Financial Models, YOLOv8/v11 BISINDO Sign Language Detection, 2D Fast Fourier Transform.
-* **[ APPLIED DATA SCIENCE & WEB3 ]**: CRISP-DM Framework, Streamlit Dashboards, FastAPI Microservices, Solidity Governance Smart Contracts (`NexusDAO`), Foundry Test Suites.
-
-> *Note: In this 12-trimester curriculum, trimesters dedicated to theoretical mathematics, linear algebra, calculus, and general university requirements do not contain software code archives.*
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## [ // CHELLSPACE SECURITY ECOSYSTEM SHOWCASE ]
-
-```
-                                  +---------------------------------------+
-                                  |   ChellSpace Cloud Licensing Hub      |
-                                  |   Supabase REST API & Realtime DB     |
-                                  +---------------------------------------+
-                                                      ^
-                                                      | (HWID Token Relay)
-                                                      v
-                                  +---------------------------------------+
-                                  |            CHELL NEXUS                |
-                                  |   Master Admin Command Center         |
-                                  +---------------------------------------+
-                                                      |
-                                                      +-----------------------------------+
-                                                      | (HWID Verified Authorization)     |
-                                                      v                                   v
-                           +-------------------------------------+     +-------------------------------------+
-                           |       CHELL NEXUS GATEWAY           |     |      STANDALONE TOOL MODULES        |
-                           |   Public SSO & Onboarding Client    |     |  (Proxy, Mail, OTT, VPN, Steam)     |
-                           +-------------------------------------+     +-------------------------------------+
+```bash
+node scripts/verify.mjs     # 107 tests · ~2.5s · node:test + node:assert/strict
 ```
 
-<table border="0" style="border: none; background: transparent;">
-  <tr>
-    <th align="left">Showcase Repository</th>
-    <th align="left">Ecosystem Role & Core Capabilities</th>
-    <th align="center">Access Tier</th>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellNexus">ChellNexus</a></b></td>
-    <td>Restricted Master Administration Console & Global License Control Center</td>
-    <td align="center"><code>Admin Only</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellNexusGateway">ChellNexusGateway</a></b></td>
-    <td>Public Single Sign-On (SSO) & HWID Hardware Fingerprint Registration Client</td>
-    <td align="center"><code>Public Gateway</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellHorus">ChellHorus</a></b></td>
-    <td>Advanced Web Security, Reconnaissance & Vulnerability Audit Engine</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellTMailGenerator">ChellTMailGenerator</a></b></td>
-    <td>Disposable Temp-Mail Engine & Automated OTP Verification Code Extractor</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellProxyScraper">ChellProxyScraper</a></b></td>
-    <td>Multi-Source Real-Time Asynchronous Proxy Harvester & Categorizer</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellProxyChecker">ChellProxyChecker</a></b></td>
-    <td>Multi-Threaded Proxy Health & Anonymity Level Benchmark Suite</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellMicrosoftInboxer">ChellMicrosoftInboxer</a></b></td>
-    <td>Enterprise Hotmail & Outlook Mailbox Validation & Security Suite</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellExpressVPNChecker">ChellExpressVPNChecker</a></b></td>
-    <td>ExpressVPN Subscription & Entitlement Diagnostic Utility</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellNetflixChecker">ChellNetflixChecker</a></b></td>
-    <td>Netflix Authentication Engine & Plan Tier (4K UHD) Inspector</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellCrunchyrollChecker">ChellCrunchyrollChecker</a></b></td>
-    <td>Crunchyroll Premium Membership & Expiration Verification Suite</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellSteamChecker">ChellSteamChecker</a></b></td>
-    <td>Steam Guard 2FA Security, VAC Ban Audit & Asset Valuator</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
-  <tr>
-    <td><b><a href="https://github.com/MarchellProGit/ChellTodTVChecker">ChellTodTVChecker</a></b></td>
-    <td>TOD.TV Sports & Streaming Entitlement Verification Tool</td>
-    <td align="center"><code>Module User</code></td>
-  </tr>
+The rule written into that repo's `AGENTS.md`:
+
+> **Green, or it is not done.** If a test fails, fix the code — never weaken the test.
+> Existing tests are the specification, not an obstacle.
+
+One file is deliberately excluded: `merchant-filter-browser.test.js` needs a real Chrome via Puppeteer, so a failure there is an environment fault, not a code fault. An oracle that goes red for environmental reasons is worse than no oracle, because it trains everyone to ignore red.
+
+</details>
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // ARSENAL ]
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**SYSTEMS & CORE**
+<br/>
+[![Core](https://skillicons.dev/icons?i=js,ts,py,java,cpp,c,php,solidity)](https://skillicons.dev)
+
+**WEB & INTERFACE**
+<br/>
+[![Web](https://skillicons.dev/icons?i=react,next,vite,tailwind,css,html)](https://skillicons.dev)
+
+</td>
+<td valign="top" width="50%">
+
+**DATA, BACKEND & STORAGE**
+<br/>
+[![Data](https://skillicons.dev/icons?i=nodejs,express,supabase,sqlite,mysql,pytorch,opencv)](https://skillicons.dev)
+
+**AUTOMATION & DEVOPS**
+<br/>
+[![Ops](https://skillicons.dev/icons?i=git,github,linux,bash,docker,selenium,vercel)](https://skillicons.dev)
+
+</td>
+</tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## [ // CORE INFRASTRUCTURE EXPERIENCE ]
-
-### [x] Lead NLP Research Engineer
-**Enterprise Architecture & Pipeline Research** | *April 2026 — Present*
-* Designed the ingestion pipeline of the Automated Regulatory Ripple-Effect Synthesizer using structural tokenization.
-* Configured local computing clusters with NVIDIA hardware acceleration to run parallelized neural model training.
-> <kbd>Data-Science</kbd> <kbd>NLP</kbd> <kbd>Knowledge-Graphs</kbd> <kbd>CUDA</kbd>
-
-### [x] Core Infrastructure & Web3 Engineer
-**Nexus & Chell Development** | *May 2026 — Present*
-* Engineered the decentralized NexusDAO platform with comprehensive smart contract testing on WSL (Forge/Anvil).
-* Programmed the data persistence system and relational ruleset defining a distributed digital service framework for Chell Store.
-* Integrated strict access tokens, HWID verification for CLI tools, and parameterized validation layers to defend against injection risks.
-> <kbd>Web3</kbd> <kbd>Solidity</kbd> <kbd>Supabase-RLS</kbd> <kbd>Next.js</kbd>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## [ // ACTIVITY & AUTOMATIONS ]
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MarchellProGit&bg_color=0d1117&color=00F0FF&line=0080FF&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="assets/stack.svg" alt="Framework adoption counted per project" width="100%" />
 </div>
 
-<br />
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // ECOSYSTEM MAP ]
+
+My work is not a pile of unrelated repos — it is **one ecosystem with shared identity, shared auth, and shared payment rails.**
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarchellProGit/MarchellProGit/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarchellProGit/MarchellProGit/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MarchellProGit/MarchellProGit/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
+<img src="assets/architecture.svg" alt="Chell ecosystem — seven layers around one core" width="100%" />
 </div>
 
-<br />
+<details open>
+<summary><b>Layer by layer</b></summary>
+
+<br/>
+
+| Layer | System | What it actually does |
+|---|---|---|
+| **Commerce core** | [**Chell Store**](https://github.com/MarchellProGit/ChellStore) | Storefront + payment + stock engine. Node ESM, **Turso LibSQL** behind a Supabase-compatible adapter, idempotent payments, CAS-based stock claims, **107 tests green**. |
+| **Identity** | **ChellNexusGateway** · **ChellNexus** | Single sign-on hub with HWID-bound licensing for CLI tools, plus the administration console that drives the rest of the estate. |
+| **Public surface** | [**ChellSpace**](https://chellspace.my.id) · [**ChellHub**](https://chellhub.web.id) | Portfolio and master portal — the front doors of the estate. |
+| **Bot fleet** | **Panel** (14 bots) | Telegram delivery layer: order routing, notifications, fulfillment, dev-ops agent. Fourteen bots, one shared token store, one deploy path. |
+| **Web3** | [**NexusDAO**](https://github.com/MarchellProGit/NexusDAO) | Solidity smart contracts (**93% of the repo**) with Forge/Anvil testing on WSL, plus a TypeScript interface layer. |
+| **Automation** | **DroSEx** | Account and workflow automation: Playwright/Puppeteer drivers, proxy rotation, retry and backoff — built to be re-run, not babysat. |
+| **Applications** | **AbsenKu · DapoerKu · DuitKu · LumbungKu · GerejaKu · AgentAI** | Six focused apps on one stack (React 19 · Vite · TypeScript · Tailwind 4 · Supabase): attendance, operations, personal finance, inventory, community, and agent tooling. |
+
+</details>
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // LIVE SURFACES ]
+
+Not screenshots of a mockup — these are the running sites, captured as they serve today.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chellhub.web.id"><img src="assets/live-chellhub.png" alt="ChellHub portal" width="100%" /></a>
+<br/>
+<b>ChellHub</b> — master ecosystem portal: catalogue, payment (CHELLPAY), pricing engine and cloud hosting behind one account.<br/>
+<sub>chellhub.web.id</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://chellspace.my.id"><img src="assets/live-chellspace.png" alt="ChellSpace portfolio" width="100%" /></a>
+<br/>
+<b>ChellSpace</b> — the personal engineering portfolio and documentation surface.<br/>
+<sub>chellspace.my.id</sub>
+</td>
+</tr>
+</table>
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // TOOLING FLEET ]
+
+Eleven services that answer one question, fast: *is this entitlement real, and is it still alive?*
+
+<details>
+<summary><b>Entitlement & account verification</b></summary>
+
+<br/>
+
+| Tool | What it verifies |
+|---|---|
+| **ChellNetflixChecker** | Netflix authentication + plan tier, including 4K UHD entitlement |
+| **ChellSteamChecker** | Steam Guard 2FA state, VAC ban audit, asset valuation |
+| **ChellCrunchyrollChecker** | Crunchyroll Premium membership and expiration |
+| **ChellExpressVPNChecker** | ExpressVPN subscription and entitlement state |
+| **ChellTodTVChecker** | TOD.TV sports & OTT streaming privileges |
+| **ChellTMailGenerator** | Disposable temp-mail engine with automated OTP retrieval |
+| **ChellMicrosoftInboxer** | Hotmail/Outlook mailbox validation, alias parsing |
+| **ChellProxyScraper** | Multi-source proxy harvesting |
+| **ChellProxyChecker** | Multi-threaded proxy health + anonymity classification |
+| **ChellHorus** | Web security and vulnerability audit engine |
+| **ChellNexusGateway** | SSO + HWID license enforcement for internal CLIs |
+
+</details>
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // DATA & VISION ]
+
+Coursework that turned into applied practice — **45 notebooks across six courses**:
+
+`Machine Learning` · `Deep Learning` · `Computer Vision & Applications` · `Exploratory Data Analysis` · `Optimization Techniques` · `Natural Language Processing`
+
+Applied work includes **YOLOv8** object detection, **OpenCV** pipelines, **Transformers** for NLP, **NetworkX** for semantic knowledge graphs, and geospatial 3D modelling — WebGL maps built from raw spatial data for village-scale terrain analysis.
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // OPERATING PRINCIPLES ]
+
+There are four, and they show up in the code rather than in this file:
+
+1. **No claim without evidence.** Every number above is measured. A summary that cannot be re-run is an opinion.
+2. **Green or it is not done.** A passing test suite is a gate, not a suggestion. Weakening a test to ship is lying with extra steps.
+3. **Fail closed.** When entitlement, identity, or payment state is uncertain, the system denies. It never falls back to "probably fine".
+4. **Automate the boring invariant.** Idempotency, retries, health checks, and drift detection belong in code — not in human memory.
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // CURRENT FOCUS ]
+
+- Hardening the commerce core: durable orders, reconcilers, and payment idempotency under restart.
+- Turning the bot fleet into a supervised, self-healing layer instead of fourteen processes holding hands.
+- Moving automation onto verified oracles, so failures surface as red tests rather than silent drift.
+- Finishing the degree at FTI UKSW, and publishing the parts of the journey worth sharing.
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+## [ // ACTIVITY ]
 
 <div align="center">
-  <i>"Translating formal domain guidelines and complex transactional logics into declarative enterprise-ready pipelines."</i>
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MarchellProGit&bg_color=080b11&color=00F0FF&line=d4af37&point=ffffff&area=true&hide_border=true&area_color=0d1420)](https://github.com/MarchellProGit)
+
+<img src="https://github.com/MarchellProGit/MarchellProGit/raw/output/github-contribution-grid-snake.svg" alt="contribution snake" width="100%" />
+
+</div>
+
+![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
+
+<div align="center">
+
+> *"Translate formal domain rules and complex transactional logic into declarative, enterprise-ready pipelines — then prove it with a test."*
+
+<sub>Salatiga, Indonesia &#183; <b>Soli Deo Gloria</b></sub>
+
 </div>

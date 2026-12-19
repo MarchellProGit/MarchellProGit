@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Measured metrics: 107 tests, 14 bots, 45 notebooks, 93 percent Solidity, 980k lines">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080b11"/>
+      <stop offset="100%" stop-color="#0b1219"/>
+    </linearGradient>
+    <linearGradient id="cardg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121b27"/>
+      <stop offset="100%" stop-color="#0c141d"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f5d76e" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .num { font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-weight:700; fill:#ffffff; }
+      .unit{ font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-weight:700; fill:#d4af37; }
+      .cap { font-family:Consolas,'Courier New',monospace; fill:#8ea1b8; font-size:12px; letter-spacing:1.6px; }
+      .sub { font-family:Consolas,'Courier New',monospace; fill:#5f7387; font-size:11px; }
+      .hd  { font-family:Consolas,'Courier New',monospace; fill:#00f0ff; font-size:12px; letter-spacing:3px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#mbg)"/>
+  <text x="600" y="42" text-anchor="middle" class="hd">M E A S U R E D &#160; &#183; &#160; N O T &#160; D E C L A R E D</text>
+  <line x1="430" y1="58" x2="770" y2="58" stroke="#1d2836" stroke-width="1"/>
+
+  <!-- 1: tests -->
+  <g>
+    <rect x="60" y="86" width="200" height="146" rx="12" fill="url(#cardg)" stroke="#243244"/>
+    <text x="86" y="150" class="num" font-size="46" >107
+    </text>
+    <text x="86" y="182" class="cap">UNIT TESTS</text>
+    <text x="86" y="202" class="sub">0 failing &#183; verify.mjs</text>
+    <rect x="86" y="216" width="148" height="2" rx="1" fill="url(#sweep)" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 2: bots -->
+  <g>
+    <rect x="280" y="86" width="200" height="146" rx="12" fill="url(#cardg)" stroke="#243244"/>
+    <text x="306" y="150" class="num" font-size="46" >14
+    </text>
+    <text x="306" y="182" class="cap">TELEGRAM BOTS</text>
+    <text x="306" y="202" class="sub">one fleet, one deploy</text>
+    <rect x="306" y="216" width="148" height="2" rx="1" fill="url(#sweep)" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 3: notebooks -->
+  <g>
+    <rect x="500" y="86" width="200" height="146" rx="12" fill="url(#cardg)" stroke="#243244"/>
+    <text x="526" y="150" class="num" font-size="46" >45
+    </text>
+    <text x="526" y="182" class="cap">NOTEBOOKS</text>
+    <text x="526" y="202" class="sub">6 courses</text>
+    <rect x="526" y="216" width="148" height="2" rx="1" fill="url(#sweep)" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 4: solidity -->
+  <g>
+    <rect x="720" y="86" width="200" height="146" rx="12" fill="url(#cardg)" stroke="#243244"/>
+    <text x="746" y="150" class="num" font-size="46" >93<tspan class="unit" font-size="30">%</tspan>
+    </text>
+    <text x="746" y="182" class="cap">SOLIDITY SHARE</text>
+    <text x="746" y="202" class="sub">NexusDAO &#183; Forge</text>
+    <rect x="746" y="216" width="148" height="2" rx="1" fill="url(#sweep)" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 5: lines -->
+  <g>
+    <rect x="940" y="86" width="200" height="146" rx="12" fill="url(#cardg)" stroke="#243244"/>
+    <text x="966" y="150" class="num" font-size="42" >980<tspan class="unit" font-size="26">k</tspan>
+    </text>
+    <text x="966" y="182" class="cap">LINES OF CODE</text>
+    <text x="966" y="202" class="sub">excl. vendor &amp; build</text>
+    <rect x="966" y="216" width="148" height="2" rx="1" fill="url(#sweep)" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="600" y="272" text-anchor="middle" class="sub">counted from the repositories &#183; if a number disagrees with a repo, the repo wins</text>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Marchell Adi Pratama — Software Engineer" width="100%" />
+<img src="assets/hero.svg?v=20261220b" alt="Marchell Adi Pratama — Software Engineer" width="100%" />
 
 [![Location](https://img.shields.io/badge/Salatiga,_Indonesia-0d1420?style=for-the-badge&logo=googlemaps&logoColor=d4af37)](https://maps.google.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1420?style=for-the-badge&logo=linkedin&logoColor=00f0ff)](https://www.linkedin.com/in/marchell-adi-pratama-407523247)
@@ -39,7 +39,7 @@ I do not ship demos. I ship **systems that run on a live host, serve real users,
 ## [ // MEASURED, NOT DECLARED ]
 
 <div align="center">
-<img src="assets/metrics.svg" alt="Measured metrics across the ecosystem" width="100%" />
+<img src="assets/metrics.svg?v=20261220b" alt="Measured metrics across the ecosystem" width="100%" />
 </div>
 
 > Every figure is counted from the repositories themselves — not estimated, not rounded up for effect.
@@ -56,7 +56,7 @@ I do not ship demos. I ship **systems that run on a live host, serve real users,
 | Languages in production use | **9** | JS · TS · Python · SQL · C · C++ · Java · PHP · Solidity |
 
 <div align="center">
-<img src="assets/terminal.svg" alt="The verification oracle running: 107 tests, 107 pass, 0 fail" width="100%" />
+<img src="assets/terminal.svg?v=20261220b" alt="The verification oracle running: 107 tests, 107 pass, 0 fail" width="100%" />
 </div>
 
 <details>
@@ -111,7 +111,7 @@ One file is deliberately excluded: `merchant-filter-browser.test.js` needs a rea
 </table>
 
 <div align="center">
-<img src="assets/stack.svg" alt="Framework adoption counted per project" width="100%" />
+<img src="assets/stack.svg?v=20261220b" alt="Framework adoption counted per project" width="100%" />
 </div>
 
 ![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
@@ -121,7 +121,7 @@ One file is deliberately excluded: `merchant-filter-browser.test.js` needs a rea
 My work is not a pile of unrelated repos — it is **one ecosystem with shared identity, shared auth, and shared payment rails.**
 
 <div align="center">
-<img src="assets/architecture.svg" alt="Chell ecosystem — seven layers around one core" width="100%" />
+<img src="assets/architecture.svg?v=20261220b" alt="Chell ecosystem — seven layers around one core" width="100%" />
 </div>
 
 <details open>
@@ -150,13 +150,13 @@ Not screenshots of a mockup — these are the running sites, captured as they se
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chellhub.web.id"><img src="assets/live-chellhub.png" alt="ChellHub portal" width="100%" /></a>
+<a href="https://chellhub.web.id"><img src="assets/live-chellhub.png?v=20261220b" alt="ChellHub portal" width="100%" /></a>
 <br/>
 <b>ChellHub</b> — master ecosystem portal: catalogue, payment (CHELLPAY), pricing engine and cloud hosting behind one account.<br/>
 <sub>chellhub.web.id</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://chellspace.my.id"><img src="assets/live-chellspace.png" alt="ChellSpace portfolio" width="100%" /></a>
+<a href="https://chellspace.my.id"><img src="assets/live-chellspace.png?v=20261220b" alt="ChellSpace portfolio" width="100%" /></a>
 <br/>
 <b>ChellSpace</b> — the personal engineering portfolio and documentation surface.<br/>
 <sub>chellspace.my.id</sub>
@@ -226,7 +226,7 @@ There are four, and they show up in the code rather than in this file:
 ## [ // ACTIVITY ]
 
 <div align="center">
-<img src="assets/activity.svg" alt="Contribution snapshot: 154 active days out of 371 tracked" width="100%" />
+<img src="assets/activity.svg?v=20261220b" alt="Contribution snapshot: 154 active days out of 371 tracked" width="100%" />
 </div>
 
 <sub>Snapshot of the real contribution calendar — regenerated on demand, not a third-party live widget. Live widgets were removed after their upstream services started answering `402` and empty bodies; a broken image is worse than no image.</sub>

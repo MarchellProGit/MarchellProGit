@@ -226,12 +226,10 @@ There are four, and they show up in the code rather than in this file:
 ## [ // ACTIVITY ]
 
 <div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MarchellProGit&bg_color=080b11&color=00F0FF&line=d4af37&point=ffffff&area=true&hide_border=true&area_color=0d1420)](https://github.com/MarchellProGit)
-
-<img src="https://github.com/MarchellProGit/MarchellProGit/raw/output/github-contribution-grid-snake.svg" alt="contribution snake" width="100%" />
-
+<img src="assets/activity.svg" alt="Contribution snapshot: 154 active days out of 371 tracked" width="100%" />
 </div>
+
+<sub>Snapshot of the real contribution calendar — regenerated on demand, not a third-party live widget. Live widgets were removed after their upstream services started answering `402` and empty bodies; a broken image is worse than no image.</sub>
 
 ![](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
 

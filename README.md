@@ -227,7 +227,7 @@ There are four, and they show up in the code rather than in this file:
 
 <div align="center">
 
-<img src="https://github.com/MarchellProGit/MarchellProGit/raw/output/github-contribution-grid-snake.svg" alt="contribution snake" width="100%" />
+<img src="https://github.com/MarchellProGit/MarchellProGit/raw/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%" />
 
 </div>
 
